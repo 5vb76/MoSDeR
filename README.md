@@ -14,7 +14,7 @@
 
 </div>
 
-<p align="center"><img src="assets/overview.svg" width="100%" alt="MoSDeR: bind target and context evidence, learn camera and object factors, and route them into the native decoder." /></p>
+<p align="center"><img src="assets/overview.png" width="100%" alt="MoSDeR: bind target and context evidence, learn camera and object factors, and route them into the native decoder." /></p>
 
 ## Overview
 
