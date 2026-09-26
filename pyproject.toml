@@ -1,20 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mosder"
+version = "0.1.0"
+description = "Motion-Source Decomposition and Reasoning for video-language models"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.8", "numpy", "Pillow"]
+
+[tool.setuptools.packages.find]
+include = ["mosder*"]
+
 [tool.ruff]
 target-version = "py310"
 line-length = 88
-extend-exclude = ["data", "results"]
-
 [tool.ruff.lint]
-# Catch syntax, import and undefined-name errors without rewriting research code.
 select = ["E4", "E9", "F63", "F7", "F82"]
-
-[tool.ruff.lint.per-file-ignores]
-# These standalone experiment scripts set up local module paths before imports.
-"code/**/*.py" = ["E402"]
-
-[tool.ruff.format]
-quote-style = "double"
-indent-style = "space"
-
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["code/core"]
+pythonpath = ["."]

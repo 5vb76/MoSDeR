@@ -1,0 +1,42 @@
+{
+  "date_utc": "2026-09-26T07:48:26.307977+00:00",
+  "backbone": "Molmo2-O-7B",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "cpu_tests_passed": 27,
+  "fgr": {
+    "updates_per_stage": 2,
+    "stages": [
+      "F",
+      "G",
+      "R"
+    ],
+    "finite_losses_and_gradients": true,
+    "resume_model_tensors_exact": 64,
+    "resume_optimizer_scheduler_sampler_rng_exact": true
+  },
+  "evaluation": {
+    "real_rgb20_samples": 4,
+    "sources": [
+      "ADT-LiteOffice",
+      "HOT3D",
+      "TACO-V1-allocentric",
+      "AV2"
+    ],
+    "states": [
+      "neither",
+      "camera_only",
+      "object_only",
+      "both"
+    ],
+    "archived_R_checkpoint_loaded": true,
+    "generation_and_qa_readout_completed": true,
+    "parse_failures": 0
+  },
+  "downstream": {
+    "qa_examples": 8,
+    "source_examples": 2,
+    "changed_tensors": 62,
+    "backbone_and_router_unchanged": true
+  },
+  "scope": "Functional GPU validation on Molmo2. These small-sample checks are not benchmark accuracy measurements or a rerun of the full 5000-example training experiment. NVILA and Qwen3 are outside this completed GPU validation scope."
+}

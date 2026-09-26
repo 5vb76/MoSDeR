@@ -1,0 +1,15 @@
+{
+  "family": "nvila_lite_8b",
+  "dtype": "float16",
+  "seed": 20260911,
+  "stages": [
+    "F",
+    "G",
+    "R"
+  ],
+  "epochs_per_stage": 1,
+  "accumulation": 8,
+  "save_every": 25,
+  "max_new_tokens": 128,
+  "training_order": "../manifests/training_order.json"
+}

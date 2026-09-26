@@ -4,20 +4,20 @@ import pytest
 import torch
 from torch import nn
 
-from mosder_final_v1.bridge import (
+from mosder.models.bridge import (
     BoundedTemporalSourceResidual,
     DualSourceExplicitResidual,
     inject_route_sources,
 )
-from mosder_final_v1.core import MoSDeRMotionSourceCore
-from mosder_final_v1.language import canonical_answer, parse_four_line_language
-from mosder_final_v1.routing import (
+from mosder.models.core import MoSDeRMotionSourceCore
+from mosder.models.language import canonical_answer, parse_four_line_language
+from mosder.models.routing import (
     FactorRoute,
     FactorSpanDecision,
     SourceConditionedTriLoRALinear,
 )
-from mosder_final_v1.training import configure_training_stage
-from mosder_fgr_runner_candidate_v3.sampler import (
+from mosder.models.training import configure_training_stage
+from mosder.train.sampler import (
     FullCoverageStateSampler,
     SampleRef,
     SamplerContractError,
